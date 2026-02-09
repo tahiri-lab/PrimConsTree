@@ -1,0 +1,22 @@
+base_tree_path: reference_tree.txt
+out_dir: ./output_noisy_trees
+random_seed: 7
+n_trees: 20
+topology_noise: nni
+nni_moves: 0.05
+protect_anchors_in_noise: true
+length_scaling: edgewise_lognormal
+length_scale_params:
+  mu: 0.0
+  sigma: 0.05
+renormalize_root_height: to_base
+emit_metadata: true
+combined_output_file: all_trees.txt
+filename_template: sim_{:03d}.nwk
+anchor_taxa_count: 0
+anchors_explicit: []
+swap_fraction: 0.0
+preserve_paths_between_anchors: false
+combined_output_format: newick
+zip_output: false
+contract_degree2: false
