@@ -1,0 +1,22 @@
+base_tree_path: "reference_tree.txt"  #specify the path to your reference tree file
+out_dir: "./output_noisy_trees"
+random_seed: 7
+n_trees: 20 #set how many trees you need
+
+# Topology noise
+topology_noise: nni
+nni_moves: 0.05              # 5% of leaf count (e.g., 200 leaves -> ~10 moves)
+protect_anchors_in_noise: true
+
+# Or label swapping (does NOT change branching shape, just relabels leaves)
+# topology_noise: swap_labels
+# swap_fraction: 0.10         # swap ~10% of leaves (in pairs)
+
+# Branch-length noise
+length_scaling: edgewise_lognormal
+length_scale_params: {mu: 0.0, sigma: 0.05}
+renormalize_root_height: to_base
+
+emit_metadata: true
+combined_output_file: all_trees.txt
+filename_template: "sim_{:03d}.nwk"
