@@ -1,0 +1,3 @@
+[submodule "scripts/tools/external/FDCT_new"]
+	path = scripts/tools/external/FDCT_new
+	url = https://github.com/tswddd2/FDCT_new
