@@ -1,3 +1,4 @@
+import platform
 import subprocess
 import timeit
 
@@ -9,19 +10,34 @@ from primconstree import primconstree
 
 from .trees import map_from_fact, phylo_to_ete3, read_trees, set_cst_length
 
+# FACT (Linux binaries)
 # Path to fdct (from fact repo) compiled binaries
 PATH_TO_FACT1 = "scripts/tools/fact"  # FACT compiled binary
 PATH_TO_FACT2 = "scripts/tools/fact2"  # FACT2 compiled binary
 
+# FDCT_new (source repo as submodule) For macOS
+FDCT_NEW_DIR = "scripts/tools/external/FDCT_new"
+FDCT_NEW_BIN = f"{FDCT_NEW_DIR}/fdct_new:"
 
 def fdct(input_file, cst):
-    cmd = [PATH_TO_FACT2, "freq", input_file]
-    result = subprocess.run(cmd, capture_output=True, text=True)
-    cons = ete3.Tree(map_from_fact(result.stdout.replace("\n", ";")))
-    return set_cst_length(cons, cst)
+    sysname = platform.system()
+    if sysname == "Darwin":
+        cmd = [FDCT_NEW_BIN, input_file]
+        result = subprocess.run(cmd, capture_output=True, text=True, check=True)
+
+        out = result.stdout.strip()
+        cons = ete3.Tree(out if out.endswith(";") else out + ";", format=1)
+        return set_cst_length(cons, cst)
+    else:
+        cmd = [PATH_TO_FACT2, "freq", input_file]
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        cons = ete3.Tree(map_from_fact(result.stdout.replace("\n", ";")))
+        return set_cst_length(cons, cst)
 
 
 def maj_plus(input_file, cst):
+    if platform.system() == "Darwin":
+        raise RuntimeError("maj_plus depends on FACT1 script/binary (Linux). Run on Linux or provide a mac build.")
     cmd = ["./scripts/tools/fact1.sh", PATH_TO_FACT1, input_file, "100000000"]
     result = subprocess.run(cmd, capture_output=True, text=True)
     cons = ete3.Tree(map_from_fact(result.stdout.replace("\n", ";")))

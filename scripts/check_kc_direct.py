@@ -11,6 +11,7 @@ from utils.kcdist import KC_dist
 
 
 GT = "scripts/generator_real_data/output_noisy_trees/base_tree.nwk"
+FDCT = "scripts/outputs/eval/consensus_fdct_nobrlen.nwk"
 
 PCT_V1 = "outputs/pct_v1_real_noisy.nwk"
 PCT_V0 = "outputs/pct_v0_real_noisy.nwk"
@@ -30,7 +31,10 @@ def main():
     pairs = [
         ("pct_v1", PCT_V1),
         ("pct_v0", PCT_V0),
+        ("maj", MAJ),
+        ("fdct", FDCT),
     ]
+
     if os.path.exists(MAJ):
         pairs.append(("maj", MAJ))
 
