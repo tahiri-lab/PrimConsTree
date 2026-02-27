@@ -17,6 +17,12 @@ length_scaling: edgewise_lognormal
 length_scale_params: {mu: 0.0, sigma: 0.05}
 renormalize_root_height: to_base
 
+contraction:
+  mode: "uniform"   # uniform | depth_linear | depth_linear_inv
+  q: 0.2            # used if mode=uniform
+  q_min: 0.05       # used if mode != uniform
+  q_max: 0.35
+
 emit_metadata: true
 combined_output_file: all_trees.txt
 filename_template: "sim_{:03d}.nwk"

@@ -18,6 +18,7 @@ import json
 import math
 import os
 import random
+import ete3
 import shutil
 import sys
 from typing import Dict, List, Optional, Set
@@ -129,10 +130,70 @@ def contract_unary_nodes(t: Tree):
                 changed = True
     return t
 
+def contract_node_keep_children(n: Tree):
+    """
+    Contract internal node n by removing it and attaching its children to its parent.
+    Edge-length handling:
+      - Each child edge length becomes child.dist + n.dist (so path length to parent is preserved).
+    """
+    if n.is_root() or n.is_leaf():
+        return False
+    parent = n.up
+    if parent is None:
+        return False
+
+    # Detach children and reattach to parent
+    children = list(n.children)
+    for ch in children:
+        ch.detach()
+        ch.dist = positive(ch.dist + n.dist)
+        parent.add_child(ch)
+
+    # Remove n
+    n.detach()
+    return True
+
+
+def apply_contractions(t: Tree, cfg: dict):
+    """
+    Randomly contract internal non-root nodes.
+    Modes:
+      - uniform: q constant for all internal non-root nodes
+      - depth_linear: q increases with depth (near leaves higher)
+      - depth_linear_inv: q decreases with depth (near root higher)
+
+    Config:
+      contraction:
+        mode: uniform|depth_linear|depth_linear_inv
+        q: float              (uniform)
+        q_min: float, q_max: float  (depth-based)
+    """
+    contr = cfg.get("contraction")
+    if not contr:
+        return
+
+    mode = str(contr.get("mode", "uniform")).lower()
+    if mode == "none":
+        return
+
+    # Precompute depths
+    depths, maxd = node_depths(t)
+
+    # Iterate postorder so contracting doesn't mess traversal too much
+    nodes = [n for n in t.traverse("postorder") if (not n.is_root()) and (not n.is_leaf())]
+    for n in nodes:
+        # Node may have been detached already
+        if n.up is None:
+            continue
+
+        qv = q_for_node(n, cfg, depths, maxd)
+        if random.random() < qv:
+            contract_node_keep_children(n)
+
+    # Clean up any unary nodes created by contractions
+    contract_unary_nodes(t)
 
 # for anchor taxa
-
-
 def choose_anchor_taxa(base_leaves: List[str], k: int) -> Set[str]:
     if k <= 0:
         return set()
@@ -211,6 +272,35 @@ def parse_nni_moves(cfg: dict, n_leaves: int) -> int:
         return max(1, int(round(val * n_leaves)))  # ratio
     return int(round(val))                         # absolute
 
+def node_depths(tree: ete3.Tree):
+    # depth = number of edges from root
+    depths = {}
+    for n in tree.traverse("preorder"):
+        depths[n] = 0 if n.is_root() else depths[n.up] + 1
+    maxd = max(depths.values()) if depths else 0
+    return depths, maxd
+
+def q_for_node(node, cfg, depths, maxd):
+    contr = cfg.get("contraction", {}) or {}
+    mode = str(contr.get("mode", "uniform")).lower()
+
+    if mode == "uniform":
+        return float(contr.get("q", 0.0))
+
+    qmin = float(contr.get("q_min", 0.0))
+    qmax = float(contr.get("q_max", 0.0))
+    if maxd == 0:
+        return qmin
+
+    x = depths[node] / maxd  # 0 root, 1 near leaves
+
+    if mode == "depth_linear":
+        return qmin + (qmax - qmin) * x
+
+    if mode == "depth_linear_inv":
+        return qmax - (qmax - qmin) * x
+
+    raise ValueError(f"Unknown contraction.mode={mode}")
 
 def nni_perturb(t: Tree, moves: int, anchors: Set[str], protect_anchors: bool = True):
     """Apply a small number of rooted NNI moves.
@@ -408,6 +498,9 @@ def write_outputs(base_tree_path: str, base_tree: Tree, cfg: dict, anchors: Set[
 
         if contract_degree2:
             contract_unary_nodes(t)
+
+        # NEW: generate non-binary nodes via random contractions
+        apply_contractions(t, cfg)
 
         apply_topology_noise(t, cfg, anchors)
         apply_length_scaling(t, cfg, anchors, base_h)

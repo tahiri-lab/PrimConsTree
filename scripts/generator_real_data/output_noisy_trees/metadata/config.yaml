@@ -10,6 +10,11 @@ length_scale_params:
   mu: 0.0
   sigma: 0.05
 renormalize_root_height: to_base
+contraction:
+  mode: uniform
+  q: 0.2
+  q_min: 0.05
+  q_max: 0.35
 emit_metadata: true
 combined_output_file: all_trees.txt
 filename_template: sim_{:03d}.nwk
