@@ -24,12 +24,12 @@ def load_newick(path: str) -> str:
     return t.write(format=1)
 
 
-def sweep_lambda(nwk_a: str, nwk_b: str, step: float = 0.05):
-    lams = np.round(np.arange(0.0, 1.0 + 1e-9, step), 10)
+def sweep_lambda(nwk_a: str, nwk_b: str, step: float = 0.05, max_lam: float = 1.0):
+    lams = np.round(np.arange(0.0, max_lam + 1e-9, step), 10)
     return [(float(lam), KC_dist(nwk_a, nwk_b, float(lam))) for lam in lams]
 
 
-def main(step: float = 0.05):
+def main(step: float = 0.05, max_lam: float = 1.0):
     # Load GT and methods (if present)
     gt = load_newick(GT)
 
@@ -56,7 +56,7 @@ def main(step: float = 0.05):
         raise FileNotFoundError(f"pct_v1 not available at {PCT_V1}")
 
     # Curves vs GT
-    curves = {name: sweep_lambda(nwk, gt, step=step) for name, nwk in trees.items()}
+    curves = {name: sweep_lambda(nwk, gt, step=step, max_lam=max_lam) for name, nwk in trees.items()}
 
     # Print per-method KC curves (CSV)
     print("\n=== KC vs GT ===")
@@ -83,4 +83,4 @@ def main(step: float = 0.05):
 
 
 if __name__ == "__main__":
-    main(step=0.05)
+    main(step=0.01, max_lam=0.10)
