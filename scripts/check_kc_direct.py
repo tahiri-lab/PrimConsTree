@@ -25,9 +25,8 @@ def load_newick(path: str) -> str:
 
 
 def sweep_lambda(nwk_a: str, nwk_b: str, step: float = 0.05, max_lam: float = 1.0):
-    lams = np.round(np.arange(0.0, max_lam + 1e-9, step), 10)
+    lams = np.round(np.arange(0.0, max_lam + 1e-12, step), 10)
     return [(float(lam), KC_dist(nwk_a, nwk_b, float(lam))) for lam in lams]
-
 
 def main(step: float = 0.05, max_lam: float = 1.0):
     # Load GT and methods (if present)
@@ -83,4 +82,4 @@ def main(step: float = 0.05, max_lam: float = 1.0):
 
 
 if __name__ == "__main__":
-    main(step=0.01, max_lam=0.10)
+    main(step=0.001, max_lam=0.01)

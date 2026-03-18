@@ -12,6 +12,32 @@ from Bio.Phylo._io import read
 from .kcdist import KC_dist
 
 
+def per_tree_tqd(input_trees, consensus, exec_name):
+    vals = []
+    max_dist = 2 * math.comb(
+        len(consensus.get_leaves()), 3 if exec_name == "triplet_dist" else 4
+    )
+
+    for i, tree in enumerate(input_trees, 1):
+        cmd = [
+            "./scripts/tools/tqdist.sh",
+            exec_name,
+            tree.write(format=9),
+            consensus.write(format=9),
+        ]
+        result = subprocess.run(cmd, capture_output=True, text=True)
+
+        if result.returncode != 0:
+            vals.append((i, None, None, result.stderr.strip()))
+            continue
+
+        out = result.stdout.strip()
+        raw = float(out)
+        norm = raw / max_dist
+        vals.append((i, raw, norm, ""))
+
+    return vals
+
 def average_rf(input_trees: list[ete3.Tree], consensus: ete3.Tree) -> float:
     """Compute the average normalized Robinson and Foulds distance between the input trees and the consensus
 
@@ -48,13 +74,16 @@ def average_tqd(input_trees: list[ete3.Tree], consensus: ete3.Tree, exec: str) -
         exec (str): quartet_dist | triplet_dist
 
     Return:
-        float: the average triplet distance
+        float: the average triplet/quartet distance
     """
-    dist = 0
+    dist = 0.0
     minus = 0
     max_dist = 2 * math.comb(
         len(consensus.get_leaves()), 3 if exec == "triplet_dist" else 4
     )
+
+    print(f"[{exec}] consensus head:", consensus.write(format=9)[:120])
+    
     for tree in input_trees:
         cmd = [
             "./scripts/tools/tqdist.sh",
@@ -63,18 +92,34 @@ def average_tqd(input_trees: list[ete3.Tree], consensus: ete3.Tree, exec: str) -
             consensus.write(format=9),
         ]
         result = subprocess.run(cmd, capture_output=True, text=True)
+
         try:
-            dist += float(result.stdout) / max_dist
+            if result.returncode != 0:
+                raise RuntimeError(result.stderr.strip())
+
+            out = result.stdout.strip()
+            if not out:
+                raise ValueError("Empty stdout from tqdist executable")
+
+            dist += float(out) / max_dist
+
         except Exception:
             print(
-                f"WARNING error computing the {exec} distance metric !!!!\n executable stdrr: '{result.stderr}'"
+                f"WARNING error computing the {exec} distance metric !!!!\n"
+                f"executable stderr: '{result.stderr.strip()}'\n"
+                f"stdout: '{result.stdout.strip()}'"
             )
-            print(consensus.write())
-            print(tree.write())
+            print("Consensus:", consensus.write())
+            print("Tree:", tree.write())
             print()
             minus += 1
-    return dist / (len(input_trees) - minus)
 
+    valid = len(input_trees) - minus
+    if valid == 0:
+        print(f"WARNING: all {exec} computations failed; returning NaN")
+        return float("nan")
+    
+    return dist / valid
 
 def average_td(input_trees: list[ete3.Tree], consensus: ete3.Tree) -> float:
     """Compute the average triplet distance between the input trees and the consensus
