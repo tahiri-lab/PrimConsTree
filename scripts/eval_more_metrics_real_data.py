@@ -59,7 +59,7 @@ def main():
             print(f"[skip] {name}: missing {cpath}")
             continue
 
-        print(f"Running method: {name} -> {cpath}")
+        #print(f"Running method: {name} -> {cpath}")
         cons = load_consensus(cpath)
 
         res = {}

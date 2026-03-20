@@ -82,8 +82,8 @@ def average_tqd(input_trees: list[ete3.Tree], consensus: ete3.Tree, exec: str) -
         len(consensus.get_leaves()), 3 if exec == "triplet_dist" else 4
     )
 
-    print(f"[{exec}] consensus head:", consensus.write(format=9)[:120])
-    
+    #print(f"[{exec}] consensus head:", consensus.write(format=9)[:120])
+
     for tree in input_trees:
         cmd = [
             "./scripts/tools/tqdist.sh",
