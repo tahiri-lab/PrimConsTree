@@ -119,7 +119,7 @@ def plot_heatmap(items, mat, out_png):
 
 def plot_boxplot(within, between, out_png):
     plt.figure(figsize=(6, 5))
-    plt.boxplot([within, between], labels=["within", "between"])
+    plt.boxplot([within, between], tick_labels=["within", "between"])
     plt.ylabel("Normalized RF distance")
     plt.title("Within vs Between RF distances (Phase 1)")
     plt.tight_layout()

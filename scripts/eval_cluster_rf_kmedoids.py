@@ -6,6 +6,7 @@ import os
 import ete3
 import matplotlib.pyplot as plt
 import numpy as np
+import statistics as st
 
 
 REPO = Path(__file__).resolve().parents[1]
@@ -138,6 +139,9 @@ def main():
         print(f"Mean within RF: {sum(within_vals)/len(within_vals):.6f}")
     if between_vals:
         print(f"Mean between RF: {sum(between_vals)/len(between_vals):.6f}")
+
+    print(f"Median within RF: {st.median(within_vals):.6f}")
+    print(f"Median between RF: {st.median(between_vals):.6f}")
 
 
 if __name__ == "__main__":
