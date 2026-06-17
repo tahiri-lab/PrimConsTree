@@ -1,0 +1,48 @@
+job_id: tree-pruner-bcc75b11-0c5a-46ee-a7b2-7dc9f2034421
+email: chenowethgalazanalaura@gmail.com
+tree_base: sharktree
+tree_set: Chond_10Cal_full_trees
+sample_size: 100
+names: [Carcharhinus acronotus, Carcharhinus albimarginatus, Carcharhinus amblyrhynchos,
+  Carcharhinus brachyurus, Carcharhinus brevipinna, Carcharhinus falciformis, Carcharhinus
+    galapagensis, Carcharhinus leucas, Carcharhinus limbatus, Carcharhinus longimanus,
+  Carcharhinus melanopterus, Carcharhinus obscurus, Carcharhinus plumbeus, Carcharhinus
+    sorrah, Carcharhinus tilstoni]
+sample_trees: [Chond_10Cal_full_trees_9632.tre, Chond_10Cal_full_trees_0773.tre, Chond_10Cal_full_trees_0163.tre,
+  Chond_10Cal_full_trees_6243.tre, Chond_10Cal_full_trees_1969.tre, Chond_10Cal_full_trees_9030.tre,
+  Chond_10Cal_full_trees_4020.tre, Chond_10Cal_full_trees_0568.tre, Chond_10Cal_full_trees_0252.tre,
+  Chond_10Cal_full_trees_2179.tre, Chond_10Cal_full_trees_0820.tre, Chond_10Cal_full_trees_4870.tre,
+  Chond_10Cal_full_trees_2439.tre, Chond_10Cal_full_trees_8573.tre, Chond_10Cal_full_trees_1618.tre,
+  Chond_10Cal_full_trees_8926.tre, Chond_10Cal_full_trees_5362.tre, Chond_10Cal_full_trees_5533.tre,
+  Chond_10Cal_full_trees_5708.tre, Chond_10Cal_full_trees_1035.tre, Chond_10Cal_full_trees_8829.tre,
+  Chond_10Cal_full_trees_3285.tre, Chond_10Cal_full_trees_8058.tre, Chond_10Cal_full_trees_1885.tre,
+  Chond_10Cal_full_trees_2987.tre, Chond_10Cal_full_trees_5907.tre, Chond_10Cal_full_trees_9216.tre,
+  Chond_10Cal_full_trees_8965.tre, Chond_10Cal_full_trees_5280.tre, Chond_10Cal_full_trees_7867.tre,
+  Chond_10Cal_full_trees_8526.tre, Chond_10Cal_full_trees_7450.tre, Chond_10Cal_full_trees_2869.tre,
+  Chond_10Cal_full_trees_5187.tre, Chond_10Cal_full_trees_9120.tre, Chond_10Cal_full_trees_7214.tre,
+  Chond_10Cal_full_trees_1325.tre, Chond_10Cal_full_trees_9691.tre, Chond_10Cal_full_trees_0696.tre,
+  Chond_10Cal_full_trees_3081.tre, Chond_10Cal_full_trees_8011.tre, Chond_10Cal_full_trees_1300.tre,
+  Chond_10Cal_full_trees_7970.tre, Chond_10Cal_full_trees_6561.tre, Chond_10Cal_full_trees_1739.tre,
+  Chond_10Cal_full_trees_0147.tre, Chond_10Cal_full_trees_6650.tre, Chond_10Cal_full_trees_5030.tre,
+  Chond_10Cal_full_trees_0724.tre, Chond_10Cal_full_trees_4855.tre, Chond_10Cal_full_trees_0001.tre,
+  Chond_10Cal_full_trees_1934.tre, Chond_10Cal_full_trees_4409.tre, Chond_10Cal_full_trees_6370.tre,
+  Chond_10Cal_full_trees_8019.tre, Chond_10Cal_full_trees_0593.tre, Chond_10Cal_full_trees_6570.tre,
+  Chond_10Cal_full_trees_7691.tre, Chond_10Cal_full_trees_5582.tre, Chond_10Cal_full_trees_3583.tre,
+  Chond_10Cal_full_trees_2932.tre, Chond_10Cal_full_trees_5562.tre, Chond_10Cal_full_trees_5797.tre,
+  Chond_10Cal_full_trees_0836.tre, Chond_10Cal_full_trees_8197.tre, Chond_10Cal_full_trees_6230.tre,
+  Chond_10Cal_full_trees_1565.tre, Chond_10Cal_full_trees_7634.tre, Chond_10Cal_full_trees_1076.tre,
+  Chond_10Cal_full_trees_3726.tre, Chond_10Cal_full_trees_2836.tre, Chond_10Cal_full_trees_7792.tre,
+  Chond_10Cal_full_trees_5461.tre, Chond_10Cal_full_trees_2867.tre, Chond_10Cal_full_trees_3457.tre,
+  Chond_10Cal_full_trees_4321.tre, Chond_10Cal_full_trees_4449.tre, Chond_10Cal_full_trees_4170.tre,
+  Chond_10Cal_full_trees_7771.tre, Chond_10Cal_full_trees_5465.tre, Chond_10Cal_full_trees_0703.tre,
+  Chond_10Cal_full_trees_1782.tre, Chond_10Cal_full_trees_2532.tre, Chond_10Cal_full_trees_1061.tre,
+  Chond_10Cal_full_trees_1569.tre, Chond_10Cal_full_trees_6437.tre, Chond_10Cal_full_trees_9291.tre,
+  Chond_10Cal_full_trees_0984.tre, Chond_10Cal_full_trees_2105.tre, Chond_10Cal_full_trees_2252.tre,
+  Chond_10Cal_full_trees_2237.tre, Chond_10Cal_full_trees_7642.tre, Chond_10Cal_full_trees_6296.tre,
+  Chond_10Cal_full_trees_1160.tre, Chond_10Cal_full_trees_5301.tre, Chond_10Cal_full_trees_2388.tre,
+  Chond_10Cal_full_trees_9286.tre, Chond_10Cal_full_trees_2174.tre, Chond_10Cal_full_trees_0292.tre,
+  Chond_10Cal_full_trees_5372.tre]
+status: CREATED
+created_at: "2026-05-22T19:53:43Z"
+completed_at: ""
+bad_names: {}

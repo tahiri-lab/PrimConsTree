@@ -1,0 +1,6 @@
+tree_file,n_leaves,topology_noise,nni_moves,swap_fraction,length_scaling,length_scale_params,renormalize_root_height,tree_height
+sim_001.nwk,15,nni,2,0.0,edgewise_lognormal,"{""mu"": 0.0, ""sigma"": 0.1}",none,11.67889062092322
+sim_002.nwk,15,nni,2,0.0,edgewise_lognormal,"{""mu"": 0.0, ""sigma"": 0.1}",none,10.62946762818893
+sim_003.nwk,15,nni,2,0.0,edgewise_lognormal,"{""mu"": 0.0, ""sigma"": 0.1}",none,27.21605393709795
+sim_004.nwk,15,nni,2,0.0,edgewise_lognormal,"{""mu"": 0.0, ""sigma"": 0.1}",none,16.214248952830555
+sim_005.nwk,15,nni,2,0.0,edgewise_lognormal,"{""mu"": 0.0, ""sigma"": 0.1}",none,16.57406615133155

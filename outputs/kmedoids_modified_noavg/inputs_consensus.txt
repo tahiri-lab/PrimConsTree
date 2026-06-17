@@ -1,1 +1,0 @@
-(Halobacter:0.170986,Haloarcula:0.151239,(Methanosar:0.296227,(Archaeoglo:0.300164,(Ferroplasm:0.266166,Thermoplas:0.228948,(Pyrobaculu:0.418245,(Sulfolobus:0.341325,Aeropyrum_:0.305624)24:0.073117,(Pyrococcu1:0.027061,(Pyrococcus:0.015461,Pyrococcu0:0.0154031)22:0.016677,Methanococ:0.435052,Methanobac:0.541397)21:0.451544)39:0.356327)25:0.375572)16:0.08371)15:0.30781);

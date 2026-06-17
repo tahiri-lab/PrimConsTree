@@ -1,0 +1,7 @@
+PrimConsTree V2
+Ext. majority rule
+Frequency difference
+PrimConsTree V1
+
+Robinson-Foulds
+Kendall-Coljin distance \(\lambda \)

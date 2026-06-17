@@ -1,0 +1,436 @@
+{
+  "perturbation_strategy": {
+    "topology_noise": "nni",
+    "nni_moves": 2,
+    "protect_anchors_in_noise": false,
+    "length_scaling": "edgewise_lognormal",
+    "length_scale_params": {
+      "mu": 0.0,
+      "sigma": 0.15
+    },
+    "renormalize_root_height": "none",
+    "emit_metadata": true,
+    "filename_template": "sim_{:03d}.nwk",
+    "sigma": 0.1
+  },
+  "sanity": {
+    "Amphibians": {
+      "checked": true,
+      "n_trees": 5,
+      "mean_pairwise_rf": 24.0,
+      "max_pairwise_rf": 24.0,
+      "all_identical": false
+    },
+    "Birds": {
+      "checked": true,
+      "n_trees": 5,
+      "mean_pairwise_rf": 19.0,
+      "max_pairwise_rf": 22.0,
+      "all_identical": false
+    },
+    "Mammals": {
+      "checked": true,
+      "n_trees": 5,
+      "mean_pairwise_rf": 24.0,
+      "max_pairwise_rf": 24.0,
+      "all_identical": false
+    },
+    "Sharks": {
+      "checked": true,
+      "n_trees": 5,
+      "mean_pairwise_rf": 11.2,
+      "max_pairwise_rf": 12.0,
+      "all_identical": false
+    }
+  },
+  "taxonomies": {
+    "Amphibians": {
+      "base_1": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 421101,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_2": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 430200,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_3": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 421301,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_4": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 421401,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_5": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 421501,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      }
+    },
+    "Birds": {
+      "base_1": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 431101,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_2": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 440200,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_3": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 431301,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_4": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 431401,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_5": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 431501,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      }
+    },
+    "Mammals": {
+      "base_1": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 441101,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_2": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 441201,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_3": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 441301,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_4": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 441401,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_5": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 441501,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      }
+    },
+    "Sharks": {
+      "base_1": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 460100,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_2": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 451201,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_3": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 451301,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_4": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 451401,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      },
+      "base_5": {
+        "success": true,
+        "n_trees": 5,
+        "seed": 451501,
+        "config": {
+          "topology_noise": "nni",
+          "nni_moves": 2,
+          "protect_anchors_in_noise": false,
+          "length_scaling": "edgewise_lognormal",
+          "length_scale_params": {
+            "mu": 0.0,
+            "sigma": 0.15
+          },
+          "renormalize_root_height": "none",
+          "emit_metadata": true,
+          "filename_template": "sim_{:03d}.nwk",
+          "sigma": 0.1
+        }
+      }
+    }
+  }
+}

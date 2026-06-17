@@ -1,0 +1,15 @@
+base_tree_path: /Users/analaurachenowethgalaz/Documents/PrimConsTreeTry3/outputs/phase1_base_trees/Amphibians/base_4.nwk
+out_dir: /Users/analaurachenowethgalaz/Documents/PrimConsTreeTry3/outputs/phase2_clusters_vertlife/Amphibians/base_4
+random_seed: 430400
+n_trees: 5
+topology_noise: nni
+nni_moves: 2
+protect_anchors_in_noise: false
+length_scaling: edgewise_lognormal
+length_scale_params:
+  mu: 0.0
+  sigma: 0.1
+renormalize_root_height: none
+emit_metadata: true
+length_scale_clip_sigma: 3.0
+filename_template: sim_{:03d}.nwk

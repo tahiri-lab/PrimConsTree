@@ -1,0 +1,94 @@
+{
+  "Amphibians": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      85,
+      0,
+      2,
+      21,
+      40
+    ],
+    "selected_trees": [
+      "tree_8157.nwk",
+      "tree_0048.nwk",
+      "tree_0181.nwk",
+      "tree_2326.nwk",
+      "tree_4300.nwk"
+    ],
+    "mean_pairwise_rf_all": 22.509090909090908,
+    "mean_pairwise_rf_selected": 24.0,
+    "min_pairwise_rf_selected": 24.0,
+    "spread_ratio": 1.0662358642972536,
+    "metric": "rf",
+    "base_tree_directory": "Amphibians"
+  },
+  "Birds": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      74,
+      20,
+      45,
+      2,
+      14
+    ],
+    "selected_trees": [
+      "tree_7628.nwk",
+      "tree_1575.nwk",
+      "tree_3847.nwk",
+      "tree_0282.nwk",
+      "tree_1268.nwk"
+    ],
+    "mean_pairwise_rf_all": 11.644040404040403,
+    "mean_pairwise_rf_selected": 19.0,
+    "min_pairwise_rf_selected": 16.0,
+    "spread_ratio": 1.6317360074950555,
+    "metric": "rf",
+    "base_tree_directory": "Birds"
+  },
+  "Mammals": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      47,
+      0,
+      1,
+      2,
+      3
+    ],
+    "selected_trees": [
+      "tree_5072.nwk",
+      "tree_0019.nwk",
+      "tree_0035.nwk",
+      "tree_0048.nwk",
+      "tree_0201.nwk"
+    ],
+    "mean_pairwise_rf_all": 23.404848484848486,
+    "mean_pairwise_rf_selected": 24.0,
+    "min_pairwise_rf_selected": 24.0,
+    "spread_ratio": 1.0254285566316226,
+    "metric": "rf",
+    "base_tree_directory": "Mammals"
+  },
+  "Sharks": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      6,
+      0,
+      14,
+      2,
+      3
+    ],
+    "selected_trees": [
+      "tree_0593.nwk",
+      "tree_0001.nwk",
+      "tree_1035.nwk",
+      "tree_0163.nwk",
+      "tree_0252.nwk"
+    ],
+    "mean_pairwise_rf_all": 10.181818181818182,
+    "mean_pairwise_rf_selected": 11.2,
+    "min_pairwise_rf_selected": 10.0,
+    "spread_ratio": 1.0999999999999999,
+    "metric": "rf",
+    "base_tree_directory": "Sharks"
+  }
+}

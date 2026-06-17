@@ -1,0 +1,47 @@
+job_id: tree-pruner-f4dce6fb-695f-4055-8f96-ec81bbfb92f7
+email: chenowethgalazanalaura@gmail.com
+tree_base: amphibiantree
+tree_set: amph_shl_new_Posterior_7238
+sample_size: 100
+names: [Adenomera andreae, Adenomera araucaria, Adenomera bokermanni, Adenomera coca,
+  Adenomera cotuba, Adenomera diptyx, Adenomera engelsi, Adenomera heyeri, Adenomera
+    hylaedactyla, Adenomera juikitam, Adenomera lutzi, Adenomera marmorata, Adenomera
+    martinezi, Adenomera nana, Adenomera saci]
+sample_trees: [amph_shl_new_Posterior_7238_4203.tre, amph_shl_new_Posterior_7238_0410.tre,
+  amph_shl_new_Posterior_7238_8332.tre, amph_shl_new_Posterior_7238_7288.tre, amph_shl_new_Posterior_7238_9111.tre,
+  amph_shl_new_Posterior_7238_6871.tre, amph_shl_new_Posterior_7238_4515.tre, amph_shl_new_Posterior_7238_6786.tre,
+  amph_shl_new_Posterior_7238_0364.tre, amph_shl_new_Posterior_7238_0651.tre, amph_shl_new_Posterior_7238_3891.tre,
+  amph_shl_new_Posterior_7238_0243.tre, amph_shl_new_Posterior_7238_3908.tre, amph_shl_new_Posterior_7238_0758.tre,
+  amph_shl_new_Posterior_7238_7558.tre, amph_shl_new_Posterior_7238_5750.tre, amph_shl_new_Posterior_7238_1053.tre,
+  amph_shl_new_Posterior_7238_2069.tre, amph_shl_new_Posterior_7238_9628.tre, amph_shl_new_Posterior_7238_2345.tre,
+  amph_shl_new_Posterior_7238_7445.tre, amph_shl_new_Posterior_7238_6513.tre, amph_shl_new_Posterior_7238_9348.tre,
+  amph_shl_new_Posterior_7238_7838.tre, amph_shl_new_Posterior_7238_2644.tre, amph_shl_new_Posterior_7238_9422.tre,
+  amph_shl_new_Posterior_7238_4212.tre, amph_shl_new_Posterior_7238_0777.tre, amph_shl_new_Posterior_7238_6728.tre,
+  amph_shl_new_Posterior_7238_7698.tre, amph_shl_new_Posterior_7238_0181.tre, amph_shl_new_Posterior_7238_8592.tre,
+  amph_shl_new_Posterior_7238_2595.tre, amph_shl_new_Posterior_7238_6494.tre, amph_shl_new_Posterior_7238_7240.tre,
+  amph_shl_new_Posterior_7238_9588.tre, amph_shl_new_Posterior_7238_0790.tre, amph_shl_new_Posterior_7238_2141.tre,
+  amph_shl_new_Posterior_7238_7039.tre, amph_shl_new_Posterior_7238_5624.tre, amph_shl_new_Posterior_7238_4952.tre,
+  amph_shl_new_Posterior_7238_0655.tre, amph_shl_new_Posterior_7238_2651.tre, amph_shl_new_Posterior_7238_2691.tre,
+  amph_shl_new_Posterior_7238_4413.tre, amph_shl_new_Posterior_7238_6196.tre, amph_shl_new_Posterior_7238_1052.tre,
+  amph_shl_new_Posterior_7238_3698.tre, amph_shl_new_Posterior_7238_5644.tre, amph_shl_new_Posterior_7238_6880.tre,
+  amph_shl_new_Posterior_7238_5609.tre, amph_shl_new_Posterior_7238_7510.tre, amph_shl_new_Posterior_7238_2615.tre,
+  amph_shl_new_Posterior_7238_5407.tre, amph_shl_new_Posterior_7238_4983.tre, amph_shl_new_Posterior_7238_9242.tre,
+  amph_shl_new_Posterior_7238_5767.tre, amph_shl_new_Posterior_7238_4904.tre, amph_shl_new_Posterior_7238_6680.tre,
+  amph_shl_new_Posterior_7238_5524.tre, amph_shl_new_Posterior_7238_1670.tre, amph_shl_new_Posterior_7238_2326.tre,
+  amph_shl_new_Posterior_7238_4087.tre, amph_shl_new_Posterior_7238_4906.tre, amph_shl_new_Posterior_7238_8573.tre,
+  amph_shl_new_Posterior_7238_6258.tre, amph_shl_new_Posterior_7238_4873.tre, amph_shl_new_Posterior_7238_5450.tre,
+  amph_shl_new_Posterior_7238_0190.tre, amph_shl_new_Posterior_7238_6704.tre, amph_shl_new_Posterior_7238_5481.tre,
+  amph_shl_new_Posterior_7238_1845.tre, amph_shl_new_Posterior_7238_5429.tre, amph_shl_new_Posterior_7238_8157.tre,
+  amph_shl_new_Posterior_7238_9066.tre, amph_shl_new_Posterior_7238_5019.tre, amph_shl_new_Posterior_7238_2328.tre,
+  amph_shl_new_Posterior_7238_5602.tre, amph_shl_new_Posterior_7238_2384.tre, amph_shl_new_Posterior_7238_0606.tre,
+  amph_shl_new_Posterior_7238_0048.tre, amph_shl_new_Posterior_7238_3092.tre, amph_shl_new_Posterior_7238_0774.tre,
+  amph_shl_new_Posterior_7238_4791.tre, amph_shl_new_Posterior_7238_6212.tre, amph_shl_new_Posterior_7238_4881.tre,
+  amph_shl_new_Posterior_7238_3588.tre, amph_shl_new_Posterior_7238_0135.tre, amph_shl_new_Posterior_7238_1619.tre,
+  amph_shl_new_Posterior_7238_9226.tre, amph_shl_new_Posterior_7238_4300.tre, amph_shl_new_Posterior_7238_4405.tre,
+  amph_shl_new_Posterior_7238_4121.tre, amph_shl_new_Posterior_7238_9946.tre, amph_shl_new_Posterior_7238_6672.tre,
+  amph_shl_new_Posterior_7238_4019.tre, amph_shl_new_Posterior_7238_9067.tre, amph_shl_new_Posterior_7238_9086.tre,
+  amph_shl_new_Posterior_7238_5993.tre, amph_shl_new_Posterior_7238_5245.tre]
+status: CREATED
+created_at: "2026-05-22T00:27:10Z"
+completed_at: ""
+bad_names: {}

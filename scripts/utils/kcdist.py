@@ -40,7 +40,7 @@ def _read_newick(newick_str: str, nodes: list[_KC_node],
                 last_i = i+1
         rtn.append(newick_str[last_i:])
         return rtn
-    
+
     newick_str = newick_str.rstrip(";\n")
     if newick_str[0] == '(': # not a leaf
         is_leaf = False
@@ -74,6 +74,43 @@ def _read_newick(newick_str: str, nodes: list[_KC_node],
     nodes.append(new_node)
     return len(nodes) - 1
 
+def _normalize_weighted_depths(nodes: list) -> None:
+    """Scale every node's weighted depth so the MEAN branch length is 1.
+
+    Why: the KC vector mixes a topological term (edge counts, ~1-14) with a
+    branch-length term (depth_weighted). On trees with very heterogeneous
+    branch lengths (a few branches in the tens/hundreds among many small ones)
+    the branch-length term swamps the topological term, so lam=0.5 is NOT
+    balanced 50/50 -- it behaves almost like a pure branch-length metric and
+    a single misplaced long branch makes a tree look far from everything.
+
+    Normalizing the mean branch length to 1 puts depth_weighted on the same
+    scale as depth_unweighted (a path's length sum ~ its edge count), so
+    lam=0.5 is genuinely balanced and no single long branch dominates.
+
+    Only affects lam > 0; at lam=0 depth_weighted is unused, so KC_0 / RF
+    results are unchanged. Relative branch lengths are preserved, so any
+    method whose branch lengths are closer to the truth still scores better.
+    """
+    if not nodes:
+        return
+    root_ind = len(nodes) - 1  # _read_newick appends the root last
+    branch_lengths = []
+    for i, node in enumerate(nodes):
+        if i == root_ind:
+            continue  # root has no father / no incoming branch
+        bl = node.depth_weighted - nodes[node.father].depth_weighted
+        if bl > 0:
+            branch_lengths.append(bl)
+    if not branch_lengths:
+        return
+    mean_bl = sum(branch_lengths) / len(branch_lengths)
+    if mean_bl <= 0:
+        return
+    inv = 1.0 / mean_bl
+    for node in nodes:
+        node.depth_weighted *= inv
+
 def _get_vector(focal_ind: int, nodes: list[_KC_node], lam: float) -> dict:
     focal_node = nodes[focal_ind]
     if focal_node.son == []:
@@ -93,7 +130,14 @@ def _get_vector(focal_ind: int, nodes: list[_KC_node], lam: float) -> dict:
                 rtn_vector[frozenset({item_i, item_j})] = dist
     return rtn_vector
 
-def KC_dist(tree1: str, tree2: str, lam: float = 0) -> float:
+def KC_dist(tree1: str, tree2: str, lam: float = 0, normalize: bool = True) -> float:
+    """Kendall-Colijn distance.
+
+    normalize=True (default) rescales each tree to mean branch length 1 before
+    computing the branch-length component, so lam=0.5 is genuinely balanced
+    between topology and branch lengths instead of being dominated by a few
+    very long branches. Set normalize=False to recover the original raw metric.
+    """
     if lam > 1 or lam < 0:
         raise ValueError("Invalid lambda! Lambda value should be between 0 and 1.")
     tree_node1 = []
@@ -102,6 +146,9 @@ def KC_dist(tree1: str, tree2: str, lam: float = 0) -> float:
     _read_newick(tree2, tree_node2, 0, 0)
     if tree_node1[-1].label != tree_node2[-1].label:
         raise ValueError("Invalid tree nodes! Tips of two trees should be the same.")
+    if normalize:
+        _normalize_weighted_depths(tree_node1)
+        _normalize_weighted_depths(tree_node2)
     vec1 = _get_vector(len(tree_node1)-1, tree_node1, lam)
     vec2 = _get_vector(len(tree_node2)-1, tree_node2, lam)
     rtn = 0

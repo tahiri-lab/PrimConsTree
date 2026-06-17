@@ -1,0 +1,94 @@
+{
+  "Amphibians": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      33,
+      68,
+      92,
+      34,
+      91
+    ],
+    "selected_trees": [
+      "tree_3891.nwk",
+      "tree_6494.nwk",
+      "tree_9111.nwk",
+      "tree_3908.nwk",
+      "tree_9086.nwk"
+    ],
+    "mean_pairwise_rf_all": 14.493610464778813,
+    "mean_pairwise_rf_selected": 19.583960450899692,
+    "min_pairwise_rf_selected": 17.515004516495367,
+    "spread_ratio": 1.3512133845801246,
+    "metric": "kc05",
+    "base_tree_directory": "Amphibians"
+  },
+  "Birds": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      91,
+      6,
+      10,
+      24,
+      1
+    ],
+    "selected_trees": [
+      "tree_8971.nwk",
+      "tree_0413.nwk",
+      "tree_0929.nwk",
+      "tree_1901.nwk",
+      "tree_0099.nwk"
+    ],
+    "mean_pairwise_rf_all": 14.908907047563455,
+    "mean_pairwise_rf_selected": 20.657340679773533,
+    "min_pairwise_rf_selected": 15.88987735520514,
+    "spread_ratio": 1.3855704253753154,
+    "metric": "kc05",
+    "base_tree_directory": "Birds"
+  },
+  "Mammals": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      65,
+      91,
+      2,
+      60,
+      78
+    ],
+    "selected_trees": [
+      "tree_6797.nwk",
+      "tree_9308.nwk",
+      "tree_0048.nwk",
+      "tree_6120.nwk",
+      "tree_7963.nwk"
+    ],
+    "mean_pairwise_rf_all": 13.139196369727385,
+    "mean_pairwise_rf_selected": 17.77376142819747,
+    "min_pairwise_rf_selected": 15.712471887781222,
+    "spread_ratio": 1.3527281979853876,
+    "metric": "kc05",
+    "base_tree_directory": "Mammals"
+  },
+  "Sharks": {
+    "total_trees_in_posterior": 100,
+    "selected_indices": [
+      60,
+      10,
+      80,
+      14,
+      24
+    ],
+    "selected_trees": [
+      "tree_5465.nwk",
+      "tree_0773.nwk",
+      "tree_7771.nwk",
+      "tree_1035.nwk",
+      "tree_1782.nwk"
+    ],
+    "mean_pairwise_rf_all": 7.106573266837372,
+    "mean_pairwise_rf_selected": 10.140720499481631,
+    "min_pairwise_rf_selected": 8.679078628507565,
+    "spread_ratio": 1.4269494056724954,
+    "metric": "kc05",
+    "base_tree_directory": "Sharks"
+  }
+}
