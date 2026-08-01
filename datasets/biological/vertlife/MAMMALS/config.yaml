@@ -1,0 +1,72 @@
+job_id: tree-pruner-9cc6ddc4-2933-4674-9d54-14bec4034a63
+email: chenowethgalazanalaura@gmail.com
+tree_base: mammaltree
+tree_set: MamPhy_BDvr_Completed_5911sp_topoCons_NDexp
+sample_size: 100
+names: [Crocidura ansellorum, Crocidura attenuata, Crocidura beatus, Crocidura beccarii,
+  Crocidura bottegoides, Crocidura brunnea, Crocidura cinderella, Crocidura denti,
+  Crocidura dsinezumi, Crocidura flavescens, Crocidura foxi, Crocidura grandis, Crocidura
+    harenna, Crocidura hispida, Crocidura horsfieldii, Crocidura hutanis, Crocidura
+    indochinensis, Crocidura jacksoni, Crocidura lanosa, Crocidura lasiura, Crocidura
+    lea, Crocidura littoralis, Crocidura macmillani, Crocidura mdumai, Crocidura monax,
+  Crocidura nanilla, Crocidura negligens, Crocidura negrina, Crocidura newmarki, Crocidura
+    nicobarica, Crocidura nigeriae, Crocidura nigrofusca, Crocidura orii, Crocidura
+    pergrisea, Crocidura phanluongi, Crocidura phuquocensis, Crocidura polia, Crocidura
+    pullata, Crocidura raineyi, Crocidura rapax, Crocidura shantungensis, Crocidura
+    sibirica, Crocidura sokolovi, Crocidura susiana, Crocidura tarella, Crocidura
+    tarfayensis, Crocidura theresae, Crocidura thomensis, Crocidura virgata, Crocidura
+    whitakeri]
+sample_trees: [MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3533.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4101.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2314.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1190.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9360.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9712.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0115.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3955.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8675.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0901.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8721.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3023.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4401.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0660.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1542.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0343.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4715.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_6446.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5475.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9408.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5163.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4691.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7355.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9590.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4865.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_6835.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8719.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7385.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9417.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2479.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0204.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3389.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2910.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1469.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5526.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7951.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3971.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3244.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1155.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2435.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5785.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8230.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2012.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7278.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7179.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4979.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9601.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8413.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1601.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2133.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2376.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0037.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4968.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1181.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5926.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3178.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4557.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3583.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5664.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3405.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4624.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9994.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_6536.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1816.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9154.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2043.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0076.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5708.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4745.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1121.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3815.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8929.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2769.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7580.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1662.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9732.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3566.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1918.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_3346.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0430.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_6325.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0190.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4299.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_5830.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2258.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2224.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0462.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9156.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9250.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_2388.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1670.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4217.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_8848.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_1570.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_7669.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_4685.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_6319.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0039.tre,
+  MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_0245.tre, MamPhy_BDvr_Completed_5911sp_topoCons_NDexp_9414.tre]
+status: CREATED
+created_at: "2026-06-29T03:01:32Z"
+completed_at: ""
+bad_names: {}

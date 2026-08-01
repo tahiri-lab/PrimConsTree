@@ -1,0 +1,56 @@
+job_id: tree-pruner-710114de-fbe4-4969-b0f3-409d0b6c52a3
+email: chenowethgalazanalaura@gmail.com
+tree_base: birdtree
+tree_set: EricsonStage2Full
+sample_size: 100
+names: [Zosterops abyssinicus, Zosterops albogularis, Zosterops anomalus, Zosterops
+    atriceps, Zosterops borbonicus, Zosterops buruensis, Zosterops chloris, Zosterops
+    chloronothus, Zosterops cinereus, Zosterops citrinella, Zosterops consobrinorum,
+  Zosterops erythropleurus, Zosterops everetti, Zosterops explorator, Zosterops ficedulinus,
+  Zosterops finschii, Zosterops flavifrons, Zosterops gibbsi, Zosterops griseovirescens,
+  Zosterops hypolais, Zosterops inornatus, Zosterops japonicus, Zosterops kuehni,
+  Zosterops kulambangrae, Zosterops luteus, Zosterops maderaspatanus, Zosterops meeki,
+  Zosterops metcalfii, Zosterops meyeni, Zosterops minor, Zosterops minutus, Zosterops
+    modestus, Zosterops mouroniensis, Zosterops murphyi, Zosterops mysorensis, Zosterops
+    natalis, Zosterops novaeguineae, Zosterops pallidus, Zosterops palpebrosus, Zosterops
+    poliogastrus, Zosterops rendovae, Zosterops rennellianus, Zosterops salvadorii,
+  Zosterops sanctaecrucis, Zosterops senegalensis, Zosterops somadikartai, Zosterops
+    stalkeri, Zosterops uropygialis, Zosterops vellalavella, Zosterops wallacei]
+sample_trees: [EricsonStage2Full_2343.tre, EricsonStage2Full_8205.tre, EricsonStage2Full_4664.tre,
+  EricsonStage2Full_0779.tre, EricsonStage2Full_6638.tre, EricsonStage2Full_3287.tre,
+  EricsonStage2Full_4391.tre, EricsonStage2Full_6989.tre, EricsonStage2Full_6800.tre,
+  EricsonStage2Full_5944.tre, EricsonStage2Full_7115.tre, EricsonStage2Full_1994.tre,
+  EricsonStage2Full_8116.tre, EricsonStage2Full_9681.tre, EricsonStage2Full_2329.tre,
+  EricsonStage2Full_4442.tre, EricsonStage2Full_5208.tre, EricsonStage2Full_3988.tre,
+  EricsonStage2Full_8972.tre, EricsonStage2Full_4569.tre, EricsonStage2Full_5416.tre,
+  EricsonStage2Full_4579.tre, EricsonStage2Full_2453.tre, EricsonStage2Full_0111.tre,
+  EricsonStage2Full_6781.tre, EricsonStage2Full_6027.tre, EricsonStage2Full_3361.tre,
+  EricsonStage2Full_5121.tre, EricsonStage2Full_9626.tre, EricsonStage2Full_0852.tre,
+  EricsonStage2Full_2709.tre, EricsonStage2Full_1570.tre, EricsonStage2Full_7963.tre,
+  EricsonStage2Full_5175.tre, EricsonStage2Full_8467.tre, EricsonStage2Full_1922.tre,
+  EricsonStage2Full_7401.tre, EricsonStage2Full_2841.tre, EricsonStage2Full_0728.tre,
+  EricsonStage2Full_4738.tre, EricsonStage2Full_1291.tre, EricsonStage2Full_4812.tre,
+  EricsonStage2Full_5870.tre, EricsonStage2Full_1567.tre, EricsonStage2Full_1961.tre,
+  EricsonStage2Full_1371.tre, EricsonStage2Full_1368.tre, EricsonStage2Full_3903.tre,
+  EricsonStage2Full_8674.tre, EricsonStage2Full_7723.tre, EricsonStage2Full_3583.tre,
+  EricsonStage2Full_1903.tre, EricsonStage2Full_8930.tre, EricsonStage2Full_0609.tre,
+  EricsonStage2Full_3795.tre, EricsonStage2Full_0427.tre, EricsonStage2Full_2210.tre,
+  EricsonStage2Full_7231.tre, EricsonStage2Full_6700.tre, EricsonStage2Full_1106.tre,
+  EricsonStage2Full_3736.tre, EricsonStage2Full_0041.tre, EricsonStage2Full_3867.tre,
+  EricsonStage2Full_4844.tre, EricsonStage2Full_2699.tre, EricsonStage2Full_6912.tre,
+  EricsonStage2Full_6328.tre, EricsonStage2Full_7272.tre, EricsonStage2Full_5042.tre,
+  EricsonStage2Full_3718.tre, EricsonStage2Full_9894.tre, EricsonStage2Full_6983.tre,
+  EricsonStage2Full_5655.tre, EricsonStage2Full_9581.tre, EricsonStage2Full_7299.tre,
+  EricsonStage2Full_2617.tre, EricsonStage2Full_1519.tre, EricsonStage2Full_2977.tre,
+  EricsonStage2Full_7379.tre, EricsonStage2Full_2862.tre, EricsonStage2Full_9675.tre,
+  EricsonStage2Full_2774.tre, EricsonStage2Full_6803.tre, EricsonStage2Full_2749.tre,
+  EricsonStage2Full_3140.tre, EricsonStage2Full_8153.tre, EricsonStage2Full_1846.tre,
+  EricsonStage2Full_1321.tre, EricsonStage2Full_2450.tre, EricsonStage2Full_4215.tre,
+  EricsonStage2Full_7190.tre, EricsonStage2Full_0703.tre, EricsonStage2Full_4570.tre,
+  EricsonStage2Full_8527.tre, EricsonStage2Full_4694.tre, EricsonStage2Full_7287.tre,
+  EricsonStage2Full_0331.tre, EricsonStage2Full_0536.tre, EricsonStage2Full_5789.tre,
+  EricsonStage2Full_3754.tre]
+status: CREATED
+created_at: "2026-06-28T23:55:25Z"
+completed_at: ""
+bad_names: {}
