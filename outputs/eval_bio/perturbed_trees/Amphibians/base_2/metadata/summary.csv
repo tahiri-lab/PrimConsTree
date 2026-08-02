@@ -1,0 +1,6 @@
+tree_file,n_leaves,topology_noise,nni_moves,swap_fraction,length_scaling,length_scale_params,renormalize_root_height,tree_height
+sim_001.nwk,50,nni,2,0.0,internal_only_jitter,"{""mu"": 0.0, ""sigma"": 0.15}",none,88.70903805282069
+sim_002.nwk,50,nni,2,0.0,internal_only_jitter,"{""mu"": 0.0, ""sigma"": 0.15}",none,99.07832564198844
+sim_003.nwk,50,nni,2,0.0,internal_only_jitter,"{""mu"": 0.0, ""sigma"": 0.15}",none,102.77660720185173
+sim_004.nwk,50,nni,2,0.0,internal_only_jitter,"{""mu"": 0.0, ""sigma"": 0.15}",none,77.58812332913826
+sim_005.nwk,50,nni,2,0.0,internal_only_jitter,"{""mu"": 0.0, ""sigma"": 0.15}",none,130.7321499636397

@@ -17,7 +17,7 @@ kiwisolver==1.4.5
 matplotlib==3.9.0
 matplotlib-inline==0.1.7
 nest-asyncio==1.6.0
-networkx==3.2.1
+networkx
 numpy==2.0.0
 packaging==24.1
 pandas==2.2.2
@@ -41,3 +41,4 @@ tornado==6.4.1
 traitlets==5.14.3
 tzdata==2024.1
 wcwidth==0.2.13
+pyyaml

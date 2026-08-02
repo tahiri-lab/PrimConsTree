@@ -1,0 +1,15 @@
+base_tree_path: outputs/eval_bio/base_trees/Mammals/base_5.nwk
+out_dir: outputs/eval_bio/perturbed_trees/Mammals/base_5
+random_seed: 441501
+n_trees: 5
+topology_noise: nni
+nni_moves: 2
+protect_anchors_in_noise: false
+length_scaling: internal_only_jitter
+length_scale_params:
+  mu: -0.5
+  sigma: 0.01
+renormalize_root_height: none
+emit_metadata: true
+length_scale_clip_sigma: 3.0
+filename_template: sim_{:03d}.nwk
