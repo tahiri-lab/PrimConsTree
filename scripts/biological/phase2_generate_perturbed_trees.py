@@ -38,8 +38,8 @@ PERTURBATION_CONFIG = {
     "protect_anchors_in_noise": False,
     "length_scaling": "internal_only_jitter",
     "length_scale_params": {
-        "mu": -0.5,
-        "sigma": 0.01
+        "mu": 0.0,
+        "sigma": 0.15
     },
     "renormalize_root_height": "none",
     "emit_metadata": True,
@@ -173,8 +173,8 @@ def create_config_yaml(
         "protect_anchors_in_noise": perturbation_params.get("protect_anchors_in_noise", False),
         "length_scaling": perturbation_params.get("length_scaling", "internal_only_jitter"),
         "length_scale_params": perturbation_params.get("length_scale_params", {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
         }),
         "renormalize_root_height": perturbation_params.get("renormalize_root_height", "none"),
         "emit_metadata": perturbation_params.get("emit_metadata", True),
@@ -298,7 +298,7 @@ def process_single_base_tree(
     )
 
     nni = perturbation_params.get("nni_moves", 2)
-    sigma = perturbation_params.get("length_scale_params", {}).get("sigma", 0.01)
+    sigma = perturbation_params.get("length_scale_params", {}).get("sigma", 0.15)
     bl_mode = perturbation_params.get("length_scaling", "internal_only_jitter")
 
     print(f"  {nni} NNIs, sigma={sigma}, {bl_mode}...", end=" ")
@@ -367,8 +367,8 @@ def main():
     parser.add_argument(
         "--sigma",
         type=float,
-        default=0.01,
-        help="Sigma parameter for lognormal branch length scaling (default: 0.01)"
+        default=0.15,
+        help="Sigma parameter for lognormal branch length scaling (default: 0.15)"
     )
     parser.add_argument(
         "--length-scaling",
@@ -380,8 +380,8 @@ def main():
     parser.add_argument(
         "--mu",
         type=float,
-        default=-0.5,
-        help="Mu parameter for lognormal branch length scaling (default: -0.5)"
+        default=0.0,
+        help="Mu parameter for lognormal branch length scaling (default: 0.0)"
     )
     parser.add_argument(
         "--dry-run",
