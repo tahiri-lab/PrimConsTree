@@ -5,8 +5,8 @@
     "protect_anchors_in_noise": false,
     "length_scaling": "internal_only_jitter",
     "length_scale_params": {
-      "mu": -0.5,
-      "sigma": 0.01
+      "mu": 0.0,
+      "sigma": 0.15
     },
     "renormalize_root_height": "none",
     "emit_metadata": true,
@@ -54,8 +54,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -72,8 +72,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -90,8 +90,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -108,8 +108,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -126,8 +126,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -146,8 +146,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -164,8 +164,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -182,8 +182,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -200,8 +200,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -218,8 +218,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -238,8 +238,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -256,8 +256,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -274,8 +274,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -292,8 +292,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -310,8 +310,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -330,8 +330,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -348,8 +348,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -366,8 +366,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -384,8 +384,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
@@ -402,8 +402,8 @@
           "protect_anchors_in_noise": false,
           "length_scaling": "internal_only_jitter",
           "length_scale_params": {
-            "mu": -0.5,
-            "sigma": 0.01
+            "mu": 0.0,
+            "sigma": 0.15
           },
           "renormalize_root_height": "none",
           "emit_metadata": true,
