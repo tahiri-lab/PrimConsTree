@@ -94,7 +94,7 @@ def remap_numeric_tree_labels(newick_str: str, id_to_name: dict[str, str]) -> st
 def fdct(input_file, cst):
     sysname = platform.system()
 
-    if sysname == "Darwin":
+    if Path(FDCT_NEW_BIN).exists():
         nexus_path, id_to_name, tmpdir = make_numeric_nexus_from_newick_file(input_file)
 
         fdct_dir = Path(FDCT_NEW_DIR).resolve()
@@ -150,7 +150,7 @@ def fdct(input_file, cst):
         return set_cst_length(cons, cst)
     
 def maj_plus(input_file, cst):
-    if platform.system() == "Darwin":
+    if Path(FDCT_NEW_BIN).exists():
         raise RuntimeError("maj_plus depends on FACT1 script/binary (Linux). Run on Linux or provide a mac build.")
     cmd = ["./scripts/tools/fact1.sh", PATH_TO_FACT1, input_file, "100000000"]
     result = subprocess.run(cmd, capture_output=True, text=True)
